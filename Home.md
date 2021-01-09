@@ -1,3 +1,3 @@
 Welcome to the doom wiki!
 
-https://habr.com/ru/post/267037/
+* [Простой алгоритм определения пересечения двух отрезков](https://habr.com/ru/post/267037/)
